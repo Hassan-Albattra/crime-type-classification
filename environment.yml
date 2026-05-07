@@ -1,0 +1,16 @@
+name: csai801-crime
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scikit-learn
+  - imbalanced-learn
+  - matplotlib
+  - joblib
+  - jupyter
+  - nbformat
+  - xgboost
+  - tensorflow
+  - keras

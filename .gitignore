@@ -1,0 +1,48 @@
+# ── Data (large files — download separately) ──────────────────────────────────
+data/raw/
+data/processed/
+
+# ── Trained model artifacts ───────────────────────────────────────────────────
+reports/*.joblib
+*.joblib
+*.pkl
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# ── Environments ──────────────────────────────────────────────────────────────
+.env
+.venv/
+env/
+venv/
+ENV/
+*.conda
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDEs ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Logs & temp ───────────────────────────────────────────────────────────────
+*.log
+*.tmp
+.cache/
