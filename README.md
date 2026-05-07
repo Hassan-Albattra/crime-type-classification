@@ -1,11 +1,11 @@
-# 🚔 Crime Type Classification for Evidence-Based Police Resource Allocation
+#  Crime Type Classification for Evidence-Based Police Resource Allocation
 
 > **CSAI-801 Machine Learning Capstone — Winter 2026 · Queen's University**  
 > **Group 24 · Hana Amrya & Hassan Saeed**
 
 ---
 
-## 📌 Overview
+##  Overview
 
 When a 911 call comes in, dispatchers must quickly decide which unit to send — robbery team, assault unit, or patrol. Currently this decision relies on experience and intuition, which can lead to costly misallocations.
 
@@ -15,11 +15,11 @@ This project builds a **5-class crime type classifier** using the Toronto Police
 
 ---
 
-## 🏆 Key Results
+##  Key Results
 
 | Model | Test F1 (Weighted) | Test F1 (Macro) |
 |---|---|---|
-| **XGBoost ⭐ (Best)** | **0.553** | **0.426** |
+| **XGBoost  (Best)** | **0.553** | **0.426** |
 | Random Forest | 0.523 | 0.402 |
 | SMOTE + XGBoost | 0.622–0.625 | 0.391–0.394 |
 | MLP (sklearn) | 0.613 | 0.381 |
@@ -31,7 +31,7 @@ This project builds a **5-class crime type classifier** using the Toronto Police
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 crime-type-classification/
@@ -63,11 +63,11 @@ crime-type-classification/
 └── README.md
 ```
 
-> ⚠️ **Data files are not committed to this repo** (size ~200MB). See [Dataset](#-dataset) section for download instructions.
+>  **Data files are not committed to this repo** (size ~200MB). See [Dataset](#-dataset) section for download instructions.
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 - **Source:** [TPS Public Safety Data Portal](https://data.torontopolice.on.ca/datasets/TorontoPS::community-safety-indicators-open-data/) · [City of Toronto Open Data](https://open.toronto.ca/dataset/major-crime-indicators/)
 - **Full dataset:** 452,949 records (2014–2025)
@@ -101,7 +101,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🚀 Running the Notebook
+##  Running the Notebook
 
 ```bash
 jupyter notebook notebooks/01_crime_type_classification.ipynb
@@ -122,7 +122,7 @@ Run all cells top-to-bottom. The notebook covers:
 
 ---
 
-## 🧪 Methodology
+##  Methodology
 
 ### Evaluation Design
 
@@ -159,14 +159,14 @@ All `REPORT_*` columns (report date/time) are **excluded**. Reporting delays var
 
 ---
 
-## 📄 Reports
+##  Reports
 
-- 📘 [Final Report (PDF)](docs/ml_final_report.pdf)
-- 📋 [Project Proposal (PDF)](docs/ml_proposal_enchaned.pdf)
+-  [Final Report (PDF)](docs/ml_final_report.pdf)
+-  [Project Proposal (PDF)](docs/ml_proposal_enchaned.pdf)
 
 ---
 
-## 🔑 Key Findings
+##  Key Findings
 
 - **Spatial context dominates:** Top features are `LOCATION_TYPE_Parking_Lots`, `LOCATION_TYPE_Single_Home`, `PREMISES_TYPE_Outside`. Temporal features have comparatively lower importance.
 - **Auto Theft** is the easiest class to predict (recall 0.734) — distinctive spatial patterns in parking lots/driveways at night.
@@ -175,7 +175,7 @@ All `REPORT_*` columns (report date/time) are **excluded**. Reporting delays var
 - **MLP underperforms trees** on this tabular dataset, especially without `class_weight` support.
 
 ---
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - Python
 - Pandas
@@ -188,7 +188,7 @@ All `REPORT_*` columns (report date/time) are **excluded**. Reporting delays var
 
 ---
 
-## 📚 References
+##  References
 
 1. Toronto Police Service. *Community Safety Indicators (CSI) Dataset*. https://data.torontopolice.on.ca
 2. City of Toronto. *Major Crime Indicators Open Data*. https://open.toronto.ca
@@ -198,6 +198,6 @@ All `REPORT_*` columns (report date/time) are **excluded**. Reporting delays var
 
 ---
 
-## 📝 License
+##  License
 
 This project is submitted for academic purposes under CSAI-801 at Queen's University, Winter 2026. Dataset usage is subject to [TPS Open Data Terms of Use](https://data.torontopolice.on.ca/pages/open-data-terms-of-service).
