@@ -87,7 +87,7 @@ The notebook will automatically generate the processed subset on first run.
 ### Option A — Conda (recommended)
 
 ```bash
-git clone https://github.com/<your-username>/crime-type-classification.git
+git clone https://github.com/Hassan-Albattra/crime-type-classification.git
 cd crime-type-classification
 conda env create -f environment.yml
 conda activate csai801-crime
